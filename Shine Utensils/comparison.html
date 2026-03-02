@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shine Utensils - Detailed Product Comparison</title>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html"><i class="fas fa-utensils"></i> Shine Utensils</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                        <li class="nav-item"><a class="nav-link" href="specifications.html">Specifications</a></li>
+                        <li class="nav-item"><a class="nav-link" href="discounts.html">Discounts</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="comparison.html">Compare</a></li>
+                        <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Product Comparison</h1>
+            <p>Compare products in detail to make the best choice for your kitchen</p>
+        </div>
+    </section>
+
+    <section class="comparison-section">
+        <div class="container">
+            <h2 class="section-title">Detailed Product Comparison</h2>
+
+            <div class="comparison-selector mb-5">
+                <div class="row">
+                    <div class="col-md-12">
+                        <h4 class="mb-3">Select Comparison Type:</h4>
+                        <div class="btn-group flex-wrap" role="group">
+                            <button type="button" class="btn btn-outline-primary" onclick="showComparison('frying-pans')">🍳 Frying Pans</button>
+                            <button type="button" class="btn btn-outline-primary" onclick="showComparison('pressure-cookers')">🍲 Pressure Cookers</button>
+                            <button type="button" class="btn btn-outline-primary" onclick="showComparison('utensil-sets')">🥄 Utensil Sets</button>
+                            <button type="button" class="btn btn-outline-primary" onclick="showComparison('cookware-sets')">🍽️ Cookware Sets</button>
+                            <button type="button" class="btn btn-outline-primary" onclick="showComparison('knife-sets')">🔪 Knife Sets</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="frying-pans-comparison" class="comparison-table-container">
+                <h3 class="mb-4"><i class="fas fa-frying-pan"></i> Detailed Frying Pans Comparison</h3>
+                <p class="text-muted">Compare three different types of frying pans to find the best fit for your cooking style</p>
+                <div class="table-responsive">
+                    <table class="table table-comparison table-hover">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Stainless Steel Pan</th>
+                                <th>Non-Stick Pan</th>
+                                <th>Cast Iron Pan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="feature-name">Material</td>
+                                <td>Stainless Steel 304</td>
+                                <td>Aluminum + PTFE Non-stick</td>
+                                <td>Pre-seasoned Cast Iron</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Price</td>
+                                <td><strong>PKR 2,500</strong></td>
+                                <td><strong>PKR 1,500</strong></td>
+                                <td><strong>PKR 2,200</strong></td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Quality Level</td>
+                                <td><span class="badge bg-quality-premium">Premium</span></td>
+                                <td><span class="badge bg-quality-standard">Standard</span></td>
+                                <td><span class="badge bg-quality-premium">Premium</span></td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Diameter</td>
+                                <td>10 inches</td>
+                                <td>9.5 inches</td>
+                                <td>10 inches</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Weight</td>
+                                <td>800g</td>
+                                <td>600g</td>
+                                <td>1500g</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Heat Distribution</td>
+                                <td><i class="fas fa-check text-success"></i> Excellent</td>
+                                <td><i class="fas fa-check text-success"></i> Good</td>
+                                <td><i class="fas fa-check text-success"></i> Excellent</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Durability</td>
+                                <td><i class="fas fa-check text-success"></i> 10+ years</td>
+                                <td><i class="fas fa-check text-success"></i> 5-7 years</td>
+                                <td><i class="fas fa-check text-success"></i> Lifetime</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Induction Compatible</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Oven Safe</td>
+                                <td><i class="fas fa-check text-success"></i> Yes (350°F)</td>
+                                <td><i class="fas fa-times text-danger"></i> No (180°F)</td>
+                                <td><i class="fas fa-check text-success"></i> Yes (500°F+)</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Stovetop Safe</td>
+                                <td><i class="fas fa-check text-success"></i> Gas, Electric, Induction</td>
+                                <td><i class="fas fa-check text-success"></i> Gas, Electric</td>
+                                <td><i class="fas fa-check text-success"></i> All types</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Dishwasher Safe</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Non-stick Coating</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                                <td><i class="fas fa-check text-success"></i> Yes (PTFE)</td>
+                                <td><i class="fas fa-times text-danger"></i> Seasonal</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Oil Required</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-times text-danger"></i> Minimal</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Warranty</td>
+                                <td>2 Years</td>
+                                <td>1 Year</td>
+                                <td>Lifetime</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Best For</td>
+                                <td>Everyday cooking, sautéing</td>
+                                <td>Quick meals, light cooking</td>
+                                <td>Searing, grilling, baking</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Maintenance</td>
+                                <td>Medium (Easy to clean)</td>
+                                <td>Easy (Quick cleanup)</td>
+                                <td>High (Requires seasoning)</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Value for Money</td>
+                                <td><span class="badge bg-info">High</span></td>
+                                <td><span class="badge bg-success">Very High</span></td>
+                                <td><span class="badge bg-success">Excellent</span></td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Rating</td>
+                                <td>⭐⭐⭐⭐⭐ 4.8/5</td>
+                                <td>⭐⭐⭐⭐ 4.5/5</td>
+                                <td>⭐⭐⭐⭐⭐ 4.8/5</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="comparison-analysis">
+                    <h5>Analysis & Recommendation</h5>
+                    <p><strong>Best for Everyday Cooking:</strong> Stainless Steel Pan - Good heat distribution, versatile, and professional-grade</p>
+                    <p><strong>Best Budget Option:</strong> Non-Stick Pan - Most affordable with easy cleanup for beginners</p>
+                    <p><strong>Best Long-Term Investment:</strong> Cast Iron Pan - Lifetime durability, improves with use, excellent heat retention</p>
+                </div>
+            </div>
+
+            <div id="pressure-cookers-comparison" class="comparison-table-container" style="display: none;">
+                <h3 class="mb-4"><i class="fas fa-circle"></i> Detailed Pressure Cookers Comparison</h3>
+                <p class="text-muted">Compare pressure cookers of different capacities for different family sizes</p>
+                <div class="table-responsive">
+                    <table class="table table-comparison table-hover">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>5L Cooker</th>
+                                <th>7L Cooker</th>
+                                <th>10L Cooker</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="feature-name">Capacity</td>
+                                <td><strong>5 Liters</strong></td>
+                                <td><strong>7 Liters</strong></td>
+                                <td><strong>10 Liters</strong></td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Price</td>
+                                <td><strong>PKR 3,500</strong></td>
+                                <td><strong>PKR 4,200</strong></td>
+                                <td><strong>PKR 5,500</strong></td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Best For</td>
+                                <td>2-3 persons</td>
+                                <td>4-5 persons</td>
+                                <td>6+ persons / Bulk</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Material</td>
+                                <td>Stainless Steel 304</td>
+                                <td>Stainless Steel 304</td>
+                                <td>Stainless Steel 304</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Diameter</td>
+                                <td>8.5 inches</td>
+                                <td>9.5 inches</td>
+                                <td>11 inches</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Weight</td>
+                                <td>1200g</td>
+                                <td>1500g</td>
+                                <td>2000g</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Heat Source</td>
+                                <td><i class="fas fa-check text-success"></i> All types</td>
+                                <td><i class="fas fa-check text-success"></i> All types</td>
+                                <td><i class="fas fa-check text-success"></i> All types</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Pressure Release</td>
+                                <td><i class="fas fa-check text-success"></i> Manual & Auto</td>
+                                <td><i class="fas fa-check text-success"></i> Manual & Auto</td>
+                                <td><i class="fas fa-check text-success"></i> Manual & Auto</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Safety Lock</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Warranty</td>
+                                <td>5 Years</td>
+                                <td>5 Years</td>
+                                <td>5 Years</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Storage Space</td>
+                                <td><span class="badge bg-success">Compact</span></td>
+                                <td><span class="badge bg-info">Medium</span></td>
+                                <td><span class="badge bg-warning">Large</span></td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Cooking Time</td>
+                                <td>25-30 min</td>
+                                <td>20-25 min</td>
+                                <td>20-25 min</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Energy Efficient</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Inside Markings</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Anti-Whistle Lid</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Rating</td>
+                                <td>⭐⭐⭐⭐⭐ 4.7/5</td>
+                                <td>⭐⭐⭐⭐⭐ 4.6/5</td>
+                                <td>⭐⭐⭐⭐ 4.5/5</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="comparison-analysis">
+                    <h5>Analysis & Recommendation</h5>
+                    <p><strong>Best for Small Families:</strong> 5L Cooker - Perfect for 2-3 persons, compact storage</p>
+                    <p><strong>Best All-Rounder:</strong> 7L Cooker - Ideal for average family, good balance of capacity and storage</p>
+                    <p><strong>Best for Large Families:</strong> 10L Cooker - Excellent for bulk cooking and entertaining</p>
+                </div>
+            </div>
+
+            
+            <div id="utensil-sets-comparison" class="comparison-table-container" style="display: none;">
+                <h3 class="mb-4"><i class="fas fa-spoon"></i> Detailed Utensil Sets Comparison</h3>
+                <p class="text-muted">Compare different types of utensil sets for your cooking needs</p>
+                <div class="table-responsive">
+                    <table class="table table-comparison table-hover">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Spoon & Spatula Set</th>
+                                <th>Measuring Cups Set</th>
+                                <th>Cooking Utensil Set</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="feature-name">Price</td>
+                                <td><strong>PKR 600</strong></td>
+                                <td><strong>PKR 400</strong></td>
+                                <td><strong>PKR 1,200</strong></td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Pieces Included</td>
+                                <td>3 pieces</td>
+                                <td>4 pieces</td>
+                                <td>12 pieces</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Material</td>
+                                <td>SS + Silicone</td>
+                                <td>Stainless Steel</td>
+                                <td>SS + Various</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Items Include</td>
+                                <td>Spoon, Slotted Spoon, Spatula</td>
+                                <td>1c, 1/2c, 1/3c, 1/4c</td>
+                                <td>Complete cooking tools</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Heat Resistance</td>
+                                <td><i class="fas fa-check text-success"></i> 400°F</td>
+                                <td><i class="fas fa-times text-danger"></i> N/A</td>
+                                <td><i class="fas fa-check text-success"></i> Variable</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Dishwasher Safe</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-check text-success"></i> Most items</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Non-stick Safe</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-times text-danger"></i> N/A</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Stackable</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Storage Rack</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Warranty</td>
+                                <td>1 Year</td>
+                                <td>1 Year</td>
+                                <td>1 Year</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Best For</td>
+                                <td>Cooking & stirring</td>
+                                <td>Baking & precise cooking</td>
+                                <td>Complete kitchen needs</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Value Package</td>
+                                <td><span class="badge bg-success">Good</span></td>
+                                <td><span class="badge bg-success">Excellent</span></td>
+                                <td><span class="badge bg-info">Very Good</span></td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Rating</td>
+                                <td>⭐⭐⭐⭐ 4.3/5</td>
+                                <td>⭐⭐⭐⭐ 4.2/5</td>
+                                <td>⭐⭐⭐⭐ 4.4/5</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="comparison-analysis">
+                    <h5>Analysis & Recommendation</h5>
+                    <p><strong>Best Value Budget:</strong> Measuring Cups Set - Cheapest option, essential for baking</p>
+                    <p><strong>Best for Cooking:</strong> Spoon & Spatula Set - Perfect for everyday cooking needs</p>
+                    <p><strong>Best Complete Package:</strong> Cooking Utensil Set - Most comprehensive with storage rack</p>
+                </div>
+            </div>
+
+            
+            <div id="cookware-sets-comparison" class="comparison-table-container" style="display: none;">
+                <h3 class="mb-4"><i class="fas fa-box"></i> Detailed Cookware Sets Comparison</h3>
+                <p class="text-muted">Compare complete cookware sets for different kitchen setups</p>
+                <div class="table-responsive">
+                    <table class="table table-comparison table-hover">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>6-Piece Set</th>
+                                <th>10-Piece Set</th>
+                                <th>Non-Stick Set</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="feature-name">Price</td>
+                                <td><strong>PKR 4,000</strong></td>
+                                <td><strong>PKR 6,500</strong></td>
+                                <td><strong>PKR 4,500</strong></td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Items</td>
+                                <td>2 Pots, 2 Pans, 2 Lids</td>
+                                <td>Multiple pots, pans, lids, tools</td>
+                                <td>Complete non-stick cookware</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Material</td>
+                                <td>Stainless Steel</td>
+                                <td>Stainless Steel</td>
+                                <td>Aluminum + Non-stick</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Pot Capacity</td>
+                                <td>5L + 3L</td>
+                                <td>Multiple sizes</td>
+                                <td>Multiple sizes</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Pan Size</td>
+                                <td>10" + 8"</td>
+                                <td>Multiple sizes</td>
+                                <td>Multiple sizes</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Handles</td>
+                                <td>Glass handles</td>
+                                <td>Ergonomic handles</td>
+                                <td>Heat-resistant</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Weight</td>
+                                <td>2500g</td>
+                                <td>4000g</td>
+                                <td>2500g</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Oven Safe</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                                <td><i class="fas fa-times text-danger"></i> Limited</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Induction Safe</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Dishwasher Safe</td>
+                                <td>Partially</td>
+                                <td>Partially</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Warranty</td>
+                                <td>2 Years</td>
+                                <td>2 Years</td>
+                                <td>1 Year</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Storage Space</td>
+                                <td><span class="badge bg-success">Compact</span></td>
+                                <td><span class="badge bg-warning">Large</span></td>
+                                <td><span class="badge bg-success">Compact</span></td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Best For</td>
+                                <td>Small families</td>
+                                <td>Large families</td>
+                                <td>Quick cooking</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Rating</td>
+                                <td>⭐⭐⭐⭐ 4.6/5</td>
+                                <td>⭐⭐⭐⭐ 4.5/5</td>
+                                <td>⭐⭐⭐⭐ 4.4/5</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+           
+            <div id="knife-sets-comparison" class="comparison-table-container" style="display: none;">
+                <h3 class="mb-4"><i class="fas fa-knife"></i> Detailed Knife Sets Comparison</h3>
+                <p class="text-muted">Compare professional knife sets for your cutting needs</p>
+                <div class="table-responsive">
+                    <table class="table table-comparison table-hover">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Chef Knife 8"</th>
+                                <th>5-Piece Knife Set</th>
+                                <th>Professional Set</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="feature-name">Price</td>
+                                <td><strong>PKR 1,200</strong></td>
+                                <td><strong>PKR 3,000</strong></td>
+                                <td><strong>PKR 5,500</strong></td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Pieces</td>
+                                <td>1 knife</td>
+                                <td>5 pieces</td>
+                                <td>7-8 pieces</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Material</td>
+                                <td>High-Carbon SS</td>
+                                <td>High-Carbon SS</td>
+                                <td>German Steel</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Blade Length</td>
+                                <td>8 inches</td>
+                                <td>Variable</td>
+                                <td>Variable</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Handle</td>
+                                <td>Ergonomic Black</td>
+                                <td>Non-slip</td>
+                                <td>Premium Grip</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Sharpness</td>
+                                <td><i class="fas fa-check text-success"></i> Very Sharp</td>
+                                <td><i class="fas fa-check text-success"></i> Very Sharp</td>
+                                <td><i class="fas fa-check text-success"></i> Razor Sharp</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Warranty</td>
+                                <td>Lifetime</td>
+                                <td>Lifetime</td>
+                                <td>Lifetime</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Dishwasher Safe</td>
+                                <td><i class="fas fa-times text-danger"></i> No (Hand wash)</td>
+                                <td><i class="fas fa-times text-danger"></i> No (Hand wash)</td>
+                                <td><i class="fas fa-times text-danger"></i> No (Hand wash)</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Includes Stand</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                                <td><i class="fas fa-times text-danger"></i> No</td>
+                                <td><i class="fas fa-check text-success"></i> Yes</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Best For</td>
+                                <td>All-purpose cutting</td>
+                                <td>Complete kitchen needs</td>
+                                <td>Professional use</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Rating</td>
+                                <td>⭐⭐⭐⭐⭐ 4.9/5</td>
+                                <td>⭐⭐⭐⭐⭐ 4.8/5</td>
+                                <td>⭐⭐⭐⭐⭐ 4.9/5</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section class="conclusion-section">
+        <div class="container">
+            <h2 class="section-title">Comparison Conclusion</h2>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="conclusion-card">
+                        <h5>Key Takeaways</h5>
+                        <ul>
+                            <li>✅ Choose based on your family size and cooking frequency</li>
+                            <li>✅ Consider storage space in your kitchen</li>
+                            <li>✅ Think about induction compatibility if needed</li>
+                            <li>✅ Premium products offer better durability</li>
+                            <li>✅ Standard products are great for budget-conscious buyers</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="conclusion-card">
+                        <h5>Quick Recommendation</h5>
+                        <ul>
+                            <li>🎯 <strong>Best Overall:</strong> Premium Pressure Cooker 7L</li>
+                            <li>🎯 <strong>Best Budget:</strong> Non-Stick Frying Pan</li>
+                            <li>🎯 <strong>Best Durability:</strong> Cast Iron Pan</li>
+                            <li>🎯 <strong>Best Complete Set:</strong> 12-Piece Cookware</li>
+                            <li>🎯 <strong>Best Value:</strong> Chef Knife 8-Inch</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="cta-section">
+        <div class="container text-center">
+            <h2>Ready to Choose?</h2>
+            <p>Based on the detailed comparison above, find your perfect kitchen tools.</p>
+            <a href="products.html" class="btn btn-hero btn-primary">Shop All Products</a>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <h5>Shine Utensils</h5>
+                    <p>Premium kitchen solutions for every home. Serving customers since 2010.</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="discounts.html">Current Offers</a></li>
+                        <li><a href="comparison.html">Compare Products</a></li>
+                        <li><a href="feedback.html">Give Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Company</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2010-2026 Shine Utensils. All rights reserved.</p>
+                <p>Designed & Developed for eProject | Sem-1</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="js/script.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

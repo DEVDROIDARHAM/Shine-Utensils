@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shine Utensils - Product Specifications</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        .spec-accordion-item {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .spec-accordion-item:hover {
+            box-shadow: 0 4px 12px rgba(199, 92, 62, 0.15);
+        }
+
+        .spec-accordion-button {
+            background-color: #FFFFFF;
+            color: #333333;
+            font-weight: 600;
+            padding: 18px 25px;
+            border-left: 5px solid #D4A574;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+        }
+
+        .spec-accordion-button:not(.collapsed) {
+            background-color: #F8F7F5;
+            color: #C75C3E;
+            border-left-color: #C75C3E;
+            box-shadow: none;
+        }
+
+        .spec-accordion-button::after {
+            color: #C75C3E;
+            font-weight: bold;
+        }
+
+        .spec-accordion-button:focus {
+            box-shadow: none;
+            border-color: #C75C3E;
+        }
+
+        .accordion-body {
+            padding: 25px;
+            background-color: #FAFAFA;
+        }
+
+        .spec-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0;
+        }
+
+        .spec-table tr {
+            border-bottom: 1px solid #E0E0E0;
+        }
+
+        .spec-table tr:last-child {
+            border-bottom: none;
+        }
+
+        .spec-table td {
+            padding: 14px 0;
+        }
+
+        .spec-label {
+            font-weight: 700;
+            color: #C75C3E;
+            width: 40%;
+            padding-right: 20px;
+            font-size: 0.95rem;
+        }
+
+        .spec-value {
+            color: #333333;
+            font-size: 0.95rem;
+        }
+
+        .product-category-badge {
+            display: inline-block;
+            background-color: #D4A574;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-left: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .spec-price {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #C75C3E;
+            margin: 15px 0 0 0;
+            padding-top: 15px;
+            border-top: 2px solid #E0E0E0;
+        }
+
+        .spec-rating {
+            color: #D4A574;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+
+        .category-section {
+            margin-bottom: 40px;
+        }
+
+        .category-header {
+            background: linear-gradient(135deg, #D4A574 0%, #C75C3E 100%);
+            color: white;
+            padding: 20px 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            font-size: 1.4rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .category-icon {
+            font-size: 1.8rem;
+        }
+
+        .specifications-section {
+            padding: 60px 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html"><i class="fas fa-utensils"></i> Shine Utensils</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="specifications.html">Specifications</a></li>
+                        <li class="nav-item"><a class="nav-link" href="discounts.html">Discounts</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="comparison.html">Compare</a></li>
+                        <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Product Specifications</h1>
+            <p>Detailed information about all 54 products - Click to expand</p>
+        </div>
+    </section>
+
+    <section class="specifications-section">
+        <div class="container">
+            <h2 class="section-title">Complete Product Details</h2>
+
+            <div class="category-section">
+                <div class="category-header">
+                    <span class="category-icon"><i class="fas fa-frying-pan"></i></span>
+                    <span>Cookware (15 Products)</span>
+                </div>
+                <div class="accordion" id="cookwareAccordion">
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#cookware1">Stainless Steel Frying Pan 10" <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cookware1" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel 304</td></tr><tr><td class="spec-label">Diameter</td><td class="spec-value">10 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">800g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">2 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Everyday cooking, sautéing</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.8/5 | PKR 2500</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware2">Non-Stick Frying Pan 9.5" <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="cookware2" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Aluminum + Non-stick</td></tr><tr><td class="spec-label">Diameter</td><td class="spec-value">9.5 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">600g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Quick meals, light cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.5/5 | PKR 1500</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware3">Pressure Cooker 5L <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cookware3" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel 304</td></tr><tr><td class="spec-label">Capacity</td><td class="spec-value">5 Liters</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">1200g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">5 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Fast cooking for 2-3 persons</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.7/5 | PKR 3500</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware4">Pressure Cooker 7L <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cookware4" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel 304</td></tr><tr><td class="spec-label">Capacity</td><td class="spec-value">7 Liters</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">1500g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">5 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Family cooking (4-5 persons)</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.6/5 | PKR 4200</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware5">Pressure Cooker 10L <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cookware5" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel 304</td></tr><tr><td class="spec-label">Capacity</td><td class="spec-value">10 Liters</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">2000g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">5 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Large families, bulk cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.5/5 | PKR 5500</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware6">Stainless Steel Pot 5L <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cookware6" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel 304</td></tr><tr><td class="spec-label">Capacity</td><td class="spec-value">5 Liters</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">1100g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">3 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Cooking for families</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.6/5 | PKR 3000</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware7">Stainless Steel Pot 8L <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cookware7" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel 304</td></tr><tr><td class="spec-label">Capacity</td><td class="spec-value">8 Liters</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">1300g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">3 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Large batch cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.7/5 | PKR 3800</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware8">Cast Iron Pan 10" <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cookware8" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Pre-seasoned Cast Iron</td></tr><tr><td class="spec-label">Diameter</td><td class="spec-value">10 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">1500g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">Lifetime</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Searing, grilling, baking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.8/5 | PKR 2200</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware9">Cast Iron Dutch Oven 5.5L <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cookware9" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Cast Iron</td></tr><tr><td class="spec-label">Capacity</td><td class="spec-value">5.5 Liters</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">2000g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">Lifetime</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Versatile cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.9/5 | PKR 3500</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware10">Aluminum Pressure Cooker 3L <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="cookware10" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Aluminum</td></tr><tr><td class="spec-label">Capacity</td><td class="spec-value">3 Liters</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">700g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">2 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Quick cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.2/5 | PKR 1800</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware11">Non-Stick Sauce Pan <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="cookware11" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Aluminum + Non-stick</td></tr><tr><td class="spec-label">Capacity</td><td class="spec-value">2 Liters</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">500g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Cooking sauces</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.3/5 | PKR 1200</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware12">Stainless Steel Tawa <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="cookware12" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Diameter</td><td class="spec-value">10 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">600g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">2 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Cooking rotis, pancakes</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.4/5 | PKR 800</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware13">Copper Bottom Cookware <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cookware13" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Steel + Copper</td></tr><tr><td class="spec-label">Capacity</td><td class="spec-value">4 Liters</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">1600g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">3 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Professional cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.7/5 | PKR 4500</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware14">Hard Anodized Pot <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cookware14" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Hard-Anodized Aluminum</td></tr><tr><td class="spec-label">Capacity</td><td class="spec-value">4 Liters</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">1000g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">2 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Daily cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.6/5 | PKR 2800</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cookware15">Stainless Steel Wok <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cookware15" class="accordion-collapse collapse" data-bs-parent="#cookwareAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Diameter</td><td class="spec-value">12 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">900g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">2 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Stir-frying, Asian cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.5/5 | PKR 2100</div></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-section">
+                <div class="category-header">
+                    <span class="category-icon"><i class="fas fa-knife"></i></span>
+                    <span>Cutlery (12 Products)</span>
+                </div>
+                <div class="accordion" id="cutleryAccordion">
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cutlery1">Chef Knife 8" <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cutlery1" class="accordion-collapse collapse" data-bs-parent="#cutleryAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">High-Carbon Stainless Steel</td></tr><tr><td class="spec-label">Length</td><td class="spec-value">8 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">200g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">Lifetime</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Chopping, slicing, dicing</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.9/5 | PKR 1200</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cutlery2">Paring Knife Set (3) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="cutlery2" class="accordion-collapse collapse" data-bs-parent="#cutleryAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">3 knives</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">150g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Vegetable preparation</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.3/5 | PKR 800</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cutlery3">Butcher Knife 10" <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cutlery3" class="accordion-collapse collapse" data-bs-parent="#cutleryAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">High-Carbon Steel</td></tr><tr><td class="spec-label">Length</td><td class="spec-value">10 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">250g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">Lifetime</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Meat cutting</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.7/5 | PKR 1500</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cutlery4">Kitchen Knife Set (5) <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cutlery4" class="accordion-collapse collapse" data-bs-parent="#cutleryAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">German Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">5 knives</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">800g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">Lifetime</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Professional use</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.8/5 | PKR 3000</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cutlery5">Bread Knife 8" <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="cutlery5" class="accordion-collapse collapse" data-bs-parent="#cutleryAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Length</td><td class="spec-value">8 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">180g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Cutting bread</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.4/5 | PKR 650</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cutlery6">Vegetable Knife Set (4) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="cutlery6" class="accordion-collapse collapse" data-bs-parent="#cutleryAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">4 knives</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">200g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Vegetable cutting</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.2/5 | PKR 950</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cutlery7">Boning Knife <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cutlery7" class="accordion-collapse collapse" data-bs-parent="#cutleryAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">High-Carbon Steel</td></tr><tr><td class="spec-label">Length</td><td class="spec-value">6 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">120g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">Lifetime</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Meat preparation</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.5/5 | PKR 900</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cutlery8">Carving Knife Set (2) <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cutlery8" class="accordion-collapse collapse" data-bs-parent="#cutleryAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">High-Carbon Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">2 pieces</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">350g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">Lifetime</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Carving meat</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.6/5 | PKR 1600</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cutlery9">Damascus Chef Knife <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cutlery9" class="accordion-collapse collapse" data-bs-parent="#cutleryAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Damascus Steel</td></tr><tr><td class="spec-label">Length</td><td class="spec-value">8 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">220g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">Lifetime</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Professional cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.9/5 | PKR 2500</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cutlery10">Steak Knife Set (6) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="cutlery10" class="accordion-collapse collapse" data-bs-parent="#cutleryAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">6 knives</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">400g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Cutting meat</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.3/5 | PKR 1200</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cutlery11">Japanese Santoku Knife <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cutlery11" class="accordion-collapse collapse" data-bs-parent="#cutleryAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">High-Carbon Steel</td></tr><tr><td class="spec-label">Length</td><td class="spec-value">7 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">210g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">Lifetime</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Precision cutting</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.7/5 | PKR 1800</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cutlery12">Cleaver Knife 7" <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="cutlery12" class="accordion-collapse collapse" data-bs-parent="#cutleryAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">High-Carbon Steel</td></tr><tr><td class="spec-label">Length</td><td class="spec-value">7 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">500g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">Lifetime</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Chopping bones</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.6/5 | PKR 1100</div></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-section">
+                <div class="category-header">
+                    <span class="category-icon"><i class="fas fa-spoon"></i></span>
+                    <span>Utensils (12 Products)</span>
+                </div>
+                <div class="accordion" id="utensilsAccordion">
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#utensils1">Spoon & Spatula Set (3) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="utensils1" class="accordion-collapse collapse" data-bs-parent="#utensilsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel + Silicone</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">3 items</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">150g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Cooking & stirring</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.3/5 | PKR 600</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#utensils2">Measuring Cups Set (4) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="utensils2" class="accordion-collapse collapse" data-bs-parent="#utensilsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">4 cups</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">150g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Precise measurements</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.2/5 | PKR 400</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#utensils3">Measuring Spoons Set (6) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="utensils3" class="accordion-collapse collapse" data-bs-parent="#utensilsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">6 spoons</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">100g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Ingredient measurement</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.1/5 | PKR 350</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#utensils4">Cooking Utensil Set (12) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="utensils4" class="accordion-collapse collapse" data-bs-parent="#utensilsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel + Various</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">12 items</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">600g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Complete cooking needs</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.4/5 | PKR 1200</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#utensils5">Stainless Steel Whisk <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="utensils5" class="accordion-collapse collapse" data-bs-parent="#utensilsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Length</td><td class="spec-value">10 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">100g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Mixing & whisking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.2/5 | PKR 350</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#utensils6">Slotted Turner Set (2) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="utensils6" class="accordion-collapse collapse" data-bs-parent="#utensilsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">2 turners</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">150g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Flipping food</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.3/5 | PKR 500</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#utensils7">Ladle Set (2) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="utensils7" class="accordion-collapse collapse" data-bs-parent="#utensilsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">2 ladles</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">200g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Serving soups</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.2/5 | PKR 450</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#utensils8">Tongs Set (2) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="utensils8" class="accordion-collapse collapse" data-bs-parent="#utensilsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel + Silicone</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">2 pairs</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">180g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Gripping & flipping</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.3/5 | PKR 550</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#utensils9">Wooden Spoon Set (4) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="utensils9" class="accordion-collapse collapse" data-bs-parent="#utensilsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Wood + Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">4 spoons</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">200g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Traditional cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.1/5 | PKR 500</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#utensils10">Silicone Baking Tools (5) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="utensils10" class="accordion-collapse collapse" data-bs-parent="#utensilsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Food-grade Silicone</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">5 tools</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">150g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Baking & mixing</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.2/5 | PKR 650</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#utensils11">Colander & Strainer Set <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="utensils11" class="accordion-collapse collapse" data-bs-parent="#utensilsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">2 pieces</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">250g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Draining vegetables</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.3/5 | PKR 700</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#utensils12">Peeler Set (3) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="utensils12" class="accordion-collapse collapse" data-bs-parent="#utensilsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">3 peelers</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">80g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Peeling vegetables</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.2/5 | PKR 400</div></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-section">
+                <div class="category-header">
+                    <span class="category-icon"><i class="fas fa-home"></i></span>
+                    <span>Serving (10 Products)</span>
+                </div>
+                <div class="accordion" id="servingAccordion">
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#serving1">Serving Dishes Set (3) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="serving1" class="accordion-collapse collapse" data-bs-parent="#servingAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel + Enamel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">3 dishes</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">600g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Serving food</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.4/5 | PKR 1200</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#serving2">Stainless Steel Serving Spoon <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="serving2" class="accordion-collapse collapse" data-bs-parent="#servingAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Length</td><td class="spec-value">12 inches</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">150g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Serving portions</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.2/5 | PKR 400</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#serving3">Serving Platter Set (2) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="serving3" class="accordion-collapse collapse" data-bs-parent="#servingAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">2 platters</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">500g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Food presentation</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.3/5 | PKR 950</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#serving4">Salad Servers Set (2) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="serving4" class="accordion-collapse collapse" data-bs-parent="#servingAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">2 pieces</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">200g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Serving salads</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.2/5 | PKR 600</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#serving5">Gravy Boat <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="serving5" class="accordion-collapse collapse" data-bs-parent="#servingAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Porcelain</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">1 boat</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">300g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Serving gravy</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.1/5 | PKR 500</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#serving6">Serving Tray <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="serving6" class="accordion-collapse collapse" data-bs-parent="#servingAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">1 tray</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">400g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">2 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Serving drinks & food</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.2/5 | PKR 800</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#serving7">Butter Dishes Set (2) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="serving7" class="accordion-collapse collapse" data-bs-parent="#servingAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">2 dishes</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">150g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Serving butter</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.0/5 | PKR 450</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#serving8">Condiment Jars (3) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="serving8" class="accordion-collapse collapse" data-bs-parent="#servingAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Glass + Metal</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">3 jars</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">400g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Storing condiments</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.2/5 | PKR 700</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#serving9">Wine Decanter Set <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="serving9" class="accordion-collapse collapse" data-bs-parent="#servingAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Crystal Glass</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">1 set</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">500g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">Lifetime</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Wine service</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.6/5 | PKR 2000</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#serving10">Serving Bowl Set (2) <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="serving10" class="accordion-collapse collapse" data-bs-parent="#servingAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">2 bowls</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">450g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">1 Year</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Serving salads & food</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.3/5 | PKR 850</div></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-section">
+                <div class="category-header">
+                    <span class="category-icon"><i class="fas fa-box"></i></span>
+                    <span>Sets (5 Products)</span>
+                </div>
+                <div class="accordion" id="setsAccordion">
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sets1">Cookware Set (6-piece) <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="sets1" class="accordion-collapse collapse" data-bs-parent="#setsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">6 pieces</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">2000g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">3 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Complete cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.5/5 | PKR 4000</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sets2">Cookware Set (10-piece) <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="sets2" class="accordion-collapse collapse" data-bs-parent="#setsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Aluminum + Non-stick</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">10 pieces</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">3500g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">5 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Professional cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.7/5 | PKR 6500</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sets3">Premium Kitchen Essentials Set <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="sets3" class="accordion-collapse collapse" data-bs-parent="#setsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Various</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">20+ items</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">5000g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">5 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Complete kitchen setup</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.8/5 | PKR 8000</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sets4">Stainless Steel Deluxe Set (8-piece) <span class="product-category-badge">Premium</span></button></h2>
+                        <div id="sets4" class="accordion-collapse collapse" data-bs-parent="#setsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Stainless Steel</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">8 pieces</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">2500g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">3 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Premium cooking</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.6/5 | PKR 5000</div></div></div>
+                    </div>
+                    <div class="accordion-item spec-accordion-item">
+                        <h2 class="accordion-header"><button class="accordion-button spec-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sets5">Kitchen Starter Pack <span class="product-category-badge">Standard</span></button></h2>
+                        <div id="sets5" class="accordion-collapse collapse" data-bs-parent="#setsAccordion"><div class="accordion-body"><table class="spec-table"><tr><td class="spec-label">Material</td><td class="spec-value">Mixed</td></tr><tr><td class="spec-label">Pieces</td><td class="spec-value">12 items</td></tr><tr><td class="spec-label">Weight</td><td class="spec-value">1800g</td></tr><tr><td class="spec-label">Warranty</td><td class="spec-value">2 Years</td></tr><tr><td class="spec-label">Best For</td><td class="spec-value">Beginners</td></tr></table><div class="spec-price"><i class="fas fa-star spec-rating"></i> 4.4/5 | PKR 3500</div></div></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container text-center">
+            <h2>Found What You Need?</h2>
+            <p>Browse our full collection and add items to your cart.</p>
+            <a href="products.html" class="btn btn-hero btn-primary">View All Products</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <h5>Shine Utensils</h5>
+                    <p>Premium kitchen solutions for every home. Serving customers since 2010.</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="discounts.html">Current Offers</a></li>
+                        <li><a href="comparison.html">Compare</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Company</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2010-2026 Shine Utensils. All rights reserved.</p>
+                <p>Designed & Developed for eProject | Sem-1</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

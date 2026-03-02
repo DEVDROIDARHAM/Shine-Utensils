@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shine Utensils - Customer Feedback</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html"><i class="fas fa-utensils"></i> Shine Utensils</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                        <li class="nav-item"><a class="nav-link" href="specifications.html">Specifications</a></li>
+                        <li class="nav-item"><a class="nav-link" href="discounts.html">Discounts</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="comparison.html">Compare</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="feedback.html">Feedback</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Customer Feedback</h1>
+            <p>Share your experience and help us improve</p>
+        </div>
+    </section>
+
+    <section class="feedback-form-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+
+                    <div id="successMessage" class="alert alert-success alert-dismissible fade" role="alert" style="display: none;">
+                        <h4 class="alert-heading"><i class="fas fa-check-circle"></i> Thank You!</h4>
+                        <p>Your feedback has been submitted successfully. We appreciate your valuable feedback.</p>
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+
+                    <form id="feedbackForm" class="feedback-form" onsubmit="submitFeedback(event)">
+
+                        <div class="form-group mb-3">
+                            <label for="fullName" class="form-label"><strong>Full Name <span class="text-danger">*</span></strong></label>
+                            <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label for="email" class="form-label"><strong>Email Address <span class="text-danger">*</span></strong></label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label for="phone" class="form-label"><strong>Phone Number (Optional)</strong></label>
+                            <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number">
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label for="product" class="form-label"><strong>Product Purchased <span class="text-danger">*</span></strong></label>
+                            <select class="form-select" id="product" required>
+                                <option value="">-- Select a product --</option>
+                                <option value="Other">Other Product</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group mb-4">
+                            <label class="form-label"><strong>Product Quality Rating <span class="text-danger">*</span></strong></label>
+                            <div class="rating-group">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="productRating" id="productRating1" value="1">
+                                    <label class="form-check-label" for="productRating1">
+                                        <i class="fas fa-star"></i> Very Poor
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="productRating" id="productRating2" value="2">
+                                    <label class="form-check-label" for="productRating2">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i> Poor
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="productRating" id="productRating3" value="3">
+                                    <label class="form-check-label" for="productRating3">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> Average
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="productRating" id="productRating4" value="4">
+                                    <label class="form-check-label" for="productRating4">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> Good
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="productRating" id="productRating5" value="5">
+                                    <label class="form-check-label" for="productRating5">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> Excellent
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group mb-4">
+                            <label class="form-label"><strong>Service Quality Rating <span class="text-danger">*</span></strong></label>
+                            <div class="rating-group">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="serviceRating" id="serviceRating1" value="1">
+                                    <label class="form-check-label" for="serviceRating1">
+                                        <i class="fas fa-star"></i> Very Poor
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="serviceRating" id="serviceRating2" value="2">
+                                    <label class="form-check-label" for="serviceRating2">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i> Poor
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="serviceRating" id="serviceRating3" value="3">
+                                    <label class="form-check-label" for="serviceRating3">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> Average
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="serviceRating" id="serviceRating4" value="4">
+                                    <label class="form-check-label" for="serviceRating4">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> Good
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="serviceRating" id="serviceRating5" value="5">
+                                    <label class="form-check-label" for="serviceRating5">
+                                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> Excellent
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group mb-4">
+                            <label for="feedback" class="form-label"><strong>Your Feedback <span class="text-danger">*</span></strong></label>
+                            <textarea class="form-control" id="feedback" rows="5" placeholder="Please share your detailed feedback (minimum 20 characters)" required></textarea>
+                            <small class="form-text text-muted">Minimum 20 characters required</small>
+                        </div>
+
+                        <div id="errorMessage" class="alert alert-danger alert-dismissible fade" role="alert" style="display: none;">
+                            <i class="fas fa-exclamation-circle"></i> <span id="errorText"></span>
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100">Submit Feedback</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <div class="container">
+            <h2 class="section-title">Why Your Feedback Matters</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="info-card">
+                        <i class="fas fa-lightbulb"></i>
+                        <h5>Improvement</h5>
+                        <p>Your feedback helps us improve our products and services.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="info-card">
+                        <i class="fas fa-handshake"></i>
+                        <h5>Trust</h5>
+                        <p>We value your opinions and use them to build trust.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="info-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h5>Growth</h5>
+                        <p>Your insights drive our growth and innovation.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="info-card">
+                        <i class="fas fa-heart"></i>
+                        <h5>Care</h5>
+                        <p>We care about your experience and satisfaction.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <h5>Shine Utensils</h5>
+                    <p>Premium kitchen solutions for every home. Serving customers since 2010.</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="discounts.html">Current Offers</a></li>
+                        <li><a href="comparison.html">Compare</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Company</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2010-2026 Shine Utensils. All rights reserved.</p>
+                <p>Designed & Developed for eProject | Sem-1</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/products-data.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            populateProductDropdown();
+        });
+    </script>
+</body>
+</html>
